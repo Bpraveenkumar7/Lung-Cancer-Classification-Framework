@@ -1,0 +1,219 @@
+{
+  "cohort": {
+    "reference": 1186,
+    "matched": 1182,
+    "unmatched": 4,
+    "excess_readings": 11,
+    "eligible": 1171,
+    "series": 601,
+    "patients": 600,
+    "medians": {
+      "1.0": 121,
+      "1.5": 6,
+      "2.0": 136,
+      "2.5": 121,
+      "3.0": 435,
+      "3.5": 94,
+      "4.0": 114,
+      "4.5": 56,
+      "5.0": 88
+    },
+    "unresolved_patients": 326
+  },
+  "bootstrap_replicates": 2000,
+  "python": "3.12.14",
+  "strict_nodule": {
+    "train_n": 413,
+    "train_positive": 205,
+    "test_n": 108,
+    "test_positive": 53,
+    "test_patients": 73,
+    "train_patients": 285,
+    "metrics": {
+      "auc": {
+        "value": 0.960548885077187,
+        "low": 0.9200850485991995,
+        "high": 0.989494316184226,
+        "usable": 2000
+      },
+      "average_precision": {
+        "value": 0.9586519989107031,
+        "low": 0.9101997452097068,
+        "high": 0.989140039019564,
+        "usable": 2000
+      },
+      "brier": {
+        "value": 0.07688577769736965,
+        "low": 0.04839994474256252,
+        "high": 0.11276097909912244,
+        "usable": 2000
+      },
+      "accuracy": {
+        "value": 0.9351851851851852,
+        "low": 0.8818024302430243,
+        "high": 0.9743589743589743,
+        "usable": 2000
+      },
+      "sensitivity": {
+        "value": 0.9622641509433962,
+        "low": 0.8979591836734694,
+        "high": 1.0,
+        "usable": 2000
+      },
+      "specificity": {
+        "value": 0.9090909090909091,
+        "low": 0.8225716845878137,
+        "high": 0.9791772959183672,
+        "usable": 2000
+      },
+      "brier_difference_vs_train_prevalence": {
+        "value": -0.173060154903383,
+        "low": -0.2017951043353976,
+        "high": -0.13740028179780436,
+        "usable": 2000
+      }
+    },
+    "calibration_in_the_large": -0.2819407973930074,
+    "calibration_slope": 1.456602105549253,
+    "model_intercept": -9.434526305363473,
+    "model_log_diameter": 4.516523359489979,
+    "tp": 51,
+    "tn": 50,
+    "fp": 5,
+    "fn": 2,
+    "boosting_comparison": {
+      "auc": {
+        "alternative": 0.9506003430531732,
+        "difference": -0.009948542024013851,
+        "low": -0.02606936854887666,
+        "high": 0.003935086232311268
+      },
+      "brier": {
+        "alternative": 0.07632856684863677,
+        "difference": -0.0005572108487328781,
+        "low": -0.010219316963183473,
+        "high": 0.010094062007099244
+      }
+    }
+  },
+  "strict_patient": {
+    "train_n": 218,
+    "train_positive": 163,
+    "test_n": 56,
+    "test_positive": 43,
+    "test_patients": 56,
+    "train_patients": 218,
+    "metrics": {
+      "auc": {
+        "value": 0.9391771019677998,
+        "low": 0.836734693877551,
+        "high": 1.0,
+        "usable": 2000
+      },
+      "average_precision": {
+        "value": 0.9782155810735979,
+        "low": 0.9359145398401639,
+        "high": 1.0,
+        "usable": 2000
+      },
+      "brier": {
+        "value": 0.07247465005340328,
+        "low": 0.04025289816640689,
+        "high": 0.11105452144104416,
+        "usable": 2000
+      },
+      "accuracy": {
+        "value": 0.9285714285714286,
+        "low": 0.8571428571428571,
+        "high": 0.9821428571428571,
+        "usable": 2000
+      },
+      "sensitivity": {
+        "value": 0.9534883720930233,
+        "low": 0.8888888888888888,
+        "high": 1.0,
+        "usable": 2000
+      },
+      "specificity": {
+        "value": 0.8461538461538461,
+        "low": 0.625,
+        "high": 1.0,
+        "usable": 2000
+      },
+      "brier_difference_vs_train_prevalence": {
+        "value": -0.10618395251732793,
+        "low": -0.16164571832021624,
+        "high": -0.05371775639964093,
+        "usable": 2000
+      }
+    },
+    "calibration_in_the_large": 0.18302519520594734,
+    "calibration_slope": 1.7246831859275042,
+    "model_intercept": -7.103051886046664,
+    "model_log_diameter": 3.6447015826202915,
+    "tp": 41,
+    "tn": 11,
+    "fp": 2,
+    "fn": 2
+  },
+  "inclusive_nodule": {
+    "train_n": 943,
+    "train_positive": 635,
+    "test_n": 228,
+    "test_positive": 152,
+    "test_patients": 121,
+    "train_patients": 474,
+    "metrics": {
+      "auc": {
+        "value": 0.7201350415512465,
+        "low": 0.6472978906120617,
+        "high": 0.7851680346051463,
+        "usable": 2000
+      },
+      "average_precision": {
+        "value": 0.8558399134255654,
+        "low": 0.7887505259407859,
+        "high": 0.9097083161469618,
+        "usable": 2000
+      },
+      "brier": {
+        "value": 0.19223126552698033,
+        "low": 0.1639410365046083,
+        "high": 0.2219692536843276,
+        "usable": 2000
+      },
+      "accuracy": {
+        "value": 0.6622807017543859,
+        "low": 0.5882289825801565,
+        "high": 0.7365853658536585,
+        "usable": 2000
+      },
+      "sensitivity": {
+        "value": 0.881578947368421,
+        "low": 0.82,
+        "high": 0.9337349397590361,
+        "usable": 2000
+      },
+      "specificity": {
+        "value": 0.2236842105263158,
+        "low": 0.13400343642611684,
+        "high": 0.32,
+        "usable": 2000
+      },
+      "brier_difference_vs_train_prevalence": {
+        "value": -0.03003606342137946,
+        "low": -0.045918513444823304,
+        "high": -0.012781086244615984,
+        "usable": 2000
+      }
+    },
+    "calibration_in_the_large": -0.12349374406032278,
+    "calibration_slope": 1.0513169002209992,
+    "model_intercept": -3.350172953832705,
+    "model_log_diameter": 2.15334362575874,
+    "tp": 134,
+    "tn": 17,
+    "fp": 59,
+    "fn": 18
+  }
+}
