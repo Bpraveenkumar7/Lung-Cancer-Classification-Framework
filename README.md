@@ -1,4 +1,10 @@
-# Pulmonary nodule evaluation and reproducibility
+# Pulmonary nodule detection and radiologist suspicion on CT
+
+This repository accompanies the revised *Cancer Investigation* manuscript. Across 888 LUNA16 CT scans, the rebuilt detector's sensitivity at one false positive per scan was 5.4% (95% CI 4.1%–6.8%). On 60 independent LUNGx patients, the automatic ensemble reached AUC 0.456 (95% CI 0.305–0.606). The results do not support a claim of reliable cancer diagnosis.
+
+[Download CT analysis code, results and figures](Lung_CT_Public_Code.zip) · [Read the clinical and whole-CT results](CT_VALIDATION_RESULTS.md)
+
+## Earlier diameter-only experiment and historical code
 
 This revision accompanies an audit of three public Colab exports and a new experiment predicting LIDC reader suspicion from reference nodule diameter. The new benchmark uses real public annotations. Its probability target is a reader-rating event among eligible nodules. A patient is positive if at least one annotated nodule reaches the high-suspicion category.
 
@@ -14,7 +20,7 @@ This revision accompanies an audit of three public Colab exports and a new exper
 | At least one high-suspicion nodule per classifiable patient | 56 patients | 43 | 0.939 (0.837–1.000) | 0.072 |
 | Nodule suspicion with median ≥3 counted positive | 228 nodules, 121 patients | 152 | 0.720 (0.647–0.785) | 0.192 |
 
-Of 1,171 reference nodules with eligible ratings, 650 had intermediate medians. These held-out results use reference diameter and reader suspicion. The archived 99.34% figure summarizes selected nodule-versus-background patches, and the public Phase 3 export uses test labels in threshold selection. Clinical cancer diagnosis, external transport and end-to-end image-model FROC remain unverified.
+Of 1,171 reference nodules with eligible ratings, 650 had intermediate medians. These held-out results use reference diameter and reader suspicion. The archived 99.34% figure summarizes selected nodule-versus-background patches, and the public Phase 3 export uses test labels in threshold selection. The full-volume and external clinical results for reconstructed methods are now available at the top of this page.
 
 [Full estimates](benchmark.json) · [Rating distribution](ratings.png) · [Reliability diagram](reliability.png) · [Bin counts](reliability.csv) · [Image model validation protocol](VALIDATION.md)
 
@@ -63,3 +69,4 @@ The split command checks the final classification test set against upstream trai
 The public archive contains notebook exports with hard-coded Colab paths and missing helper definitions. It references `Objective-1-2025/LUNA-16/phase1_improved_combo_fixed.h5` and a phase 2 checkpoint copied from `best_nodule_segmentation_model_87.5_dice.h5`. It supplies no frozen AlexNet weights, fitted ensemble, per-case predictions, verified split files or GPU profile. The supplementary benchmark does not depend on those missing files. See VALIDATION.md for the full-volume evaluation design.
 
 Public sources: [LIDC-IDRI](https://www.cancerimagingarchive.net/collection/lidc-idri/), [LUNA16](https://luna16.grand-challenge.org/Data/), [reader-table derivation](https://github.com/deep-learning-with-pytorch/dlwpt-code/blob/d6c0210143daa133bbdeddaffc8993b1e17b5174/generate_annotations_with_malignancy.ipynb), [patient mapping](https://github.com/uci-cbcl/DeepLung/blob/caa79ca248e0684bd2b2df844c868eb772cf5012/nodcls/data/LIDC-IDRI-mappingLUNA16).
+
